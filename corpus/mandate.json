@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "0.1",
+  "mandateId": "urn:uuid:00000000-0000-4000-8000-000000000001",
+  "issuer": "ed25519:demo-human",
+  "subject": "0xagent",
+  "audience": ["0xmerchant"],
+  "asset": "USDC",
+  "network": "base-sepolia",
+  "limits": { "perTx": 10000000, "total": 50000000, "maxUses": 5 },
+  "validFrom": "2026-12-01T00:00:00Z",
+  "expiresAt": "2027-01-01T00:00:00Z",
+  "nonce": "demo-mandate-nonce-0001",
+  "rails": ["x402", "eip3009", "permit2", "erc20-transfer"],
+  "purpose": "demo mandate for the authority closure corpus"
+}

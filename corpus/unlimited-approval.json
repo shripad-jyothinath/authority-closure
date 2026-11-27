@@ -1,0 +1,7 @@
+{
+  "kind": "erc20-approve",
+  "owner": "0xagent",
+  "spender": "0xmerchant",
+  "asset": "USDC",
+  "amount": "unlimited"
+}

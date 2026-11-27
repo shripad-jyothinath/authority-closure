@@ -1,0 +1,11 @@
+{
+  "kind": "eip3009",
+  "from": "0xother",
+  "to": "0xmerchant",
+  "value": 5000000,
+  "asset": "USDC",
+  "validAfter": "2026-12-01T00:00:00Z",
+  "validBefore": "2026-12-20T00:00:00Z",
+  "nonce": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "chainId": 84532
+}

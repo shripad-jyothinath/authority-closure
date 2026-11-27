@@ -1,0 +1,9 @@
+{
+  "kind": "permit2-signature",
+  "owner": "0xagent",
+  "spender": "0xmerchant",
+  "asset": "USDC",
+  "amount": 5000000,
+  "nonce": 1,
+  "deadline": "2026-12-20T00:00:00Z"
+}
