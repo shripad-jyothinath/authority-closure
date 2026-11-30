@@ -1,0 +1,29 @@
+name: New object kind
+description: Propose support for another payment or approval object.
+labels: ["enhancement", "spec"]
+body:
+  - type: input
+    id: kind
+    attributes:
+      label: Object kind
+      placeholder: "e.g. EIP-2612 permit"
+    validations:
+      required: true
+  - type: textarea
+    id: binds
+    attributes:
+      label: What does the signature bind?
+      description: List the fields that are covered by the signature, and the ones chosen at settlement.
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: Proposed effect
+      description: source, destination, amount, window, reusable.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
