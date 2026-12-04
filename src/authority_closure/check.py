@@ -22,17 +22,18 @@ from .parsers import (
 )
 
 
-def _nonces(obj: PaymentObject) -> list[str]:
+def nonces_for(obj: PaymentObject) -> list[str]:
+    """Every nonce the object presents, with a rail prefix for Permit2."""
     if isinstance(obj, (TransferAuthorization,)):
         return [obj.nonce]
     if isinstance(obj, (Permit2Signature, Permit2Allowance)):
         return [f"permit2:{obj.nonce}"]
     if isinstance(obj, X402Payment):
-        return _nonces(obj.authorization)
+        return nonces_for(obj.authorization)
     if isinstance(obj, Batch):
         collected: list[str] = []
         for item in obj.items:
-            collected.extend(_nonces(item))
+            collected.extend(nonces_for(item))
         return collected
     return []
 
@@ -191,7 +192,7 @@ def check_batch(objects: list[PaymentObject], mandate: MandateView) -> list[Viol
 
     seen: dict[str, int] = {}
     for index, obj in enumerate(objects):
-        for nonce in _nonces(obj):
+        for nonce in nonces_for(obj):
             if nonce in seen:
                 violations.append(
                     Violation(

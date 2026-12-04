@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-22
+
+### Added
+
+- `nonces_for(obj)` is public, so a stateful gate can keep its own nonce
+  ledger instead of re-checking every previous object on each request.
+
 ## [0.1.0] - 2026-12-22
 
 ### Added
