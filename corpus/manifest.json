@@ -1,0 +1,25 @@
+{
+  "safe-eip3009.json": [],
+  "x402-safe.json": [],
+  "over-limit.json": ["authority.amount"],
+  "wrong-payee.json": ["authority.destination"],
+  "wrong-source.json": ["authority.source"],
+  "expired-window.json": ["authority.window.start", "authority.window.end"],
+  "unlimited-approval.json": [
+    "authority.amount",
+    "authority.destination",
+    "authority.reuse",
+    "authority.unbounded",
+    "authority.window.start",
+    "authority.window.end"
+  ],
+  "permit2-unbound.json": ["authority.destination", "authority.window.start"],
+  "permit2-allowance.json": [
+    "authority.destination",
+    "authority.reuse",
+    "authority.window.start"
+  ],
+  "x402-mismatch.json": ["authority.mismatch", "authority.destination"],
+  "batch-split.json": ["authority.total"],
+  "zero-value.json": ["authority.amount.zero"]
+}

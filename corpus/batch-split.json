@@ -1,0 +1,27 @@
+{
+  "kind": "batch",
+  "items": [
+    {
+      "kind": "eip3009",
+      "from": "0xagent",
+      "to": "0xmerchant",
+      "value": 6000000,
+      "asset": "USDC",
+      "validAfter": "2026-12-01T00:00:00Z",
+      "validBefore": "2026-12-20T00:00:00Z",
+      "nonce": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "chainId": 84532
+    },
+    {
+      "kind": "eip3009",
+      "from": "0xagent",
+      "to": "0xmerchant",
+      "value": 6000000,
+      "asset": "USDC",
+      "validAfter": "2026-12-01T00:00:00Z",
+      "validBefore": "2026-12-20T00:00:00Z",
+      "nonce": "0x3333333333333333333333333333333333333333333333333333333333333333",
+      "chainId": 84532
+    }
+  ]
+}

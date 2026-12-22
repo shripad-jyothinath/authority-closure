@@ -1,0 +1,17 @@
+{
+  "kind": "x402",
+  "resource": "/api/expensive",
+  "payTo": "0xmerchant",
+  "amount": 5000000,
+  "authorization": {
+    "kind": "eip3009",
+    "from": "0xagent",
+    "to": "0xattacker",
+    "value": 5000000,
+    "asset": "USDC",
+    "validAfter": "2026-12-01T00:00:00Z",
+    "validBefore": "2026-12-20T00:00:00Z",
+    "nonce": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "chainId": 84532
+  }
+}

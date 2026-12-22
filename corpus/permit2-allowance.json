@@ -1,0 +1,9 @@
+{
+  "kind": "permit2-allowance",
+  "owner": "0xagent",
+  "spender": "0xmerchant",
+  "asset": "USDC",
+  "amount": 5000000,
+  "nonce": 2,
+  "expiration": "2026-12-20T00:00:00Z"
+}
